@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Welcome Page</title>
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial;
+            background: #f0f4f8;
+        }
+        nav {
+            background: #192952;
+            color: white;
+            padding: 25px 50px;
+            display: flex;
+            justify-content: space-between;
+        }
+        nav a {
+            color: white;
+            text-decoration: none;
+            margin-left: 20px;
+        }
+        .welcome {
+            background: white;
+            width: 60%;
+            margin: 100px auto;
+            padding: 50px;
+            text-align: center;
+            border-radius: 12px;
+        }
+    </style>
+</head>
+<body>
+
+<nav>
+    <h2>My Django Project</h2>
+    <div>
+        <a href="/payments/">Payment</a>
+        <a href="/products/">Products</a>
+    </div>
+</nav>
+
+<div class="welcome">
+    <h1>Welcome to My Website!</h1>
+    <p>Welcome to our Django Project.</p>
+    <h3>Explore Our Website</h3>
+    <p>Visit our Payment and Products pages.</p>
+</div>
+
+</body>
+</html>

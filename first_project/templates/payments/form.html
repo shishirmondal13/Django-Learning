@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Payment Form</title>
+</head>
+<body>
+
+    <h2>Payment Information</h2>
+
+    <form method="POST">
+        {% csrf_token %}
+
+        {{ form.customer_name.label_tag }}
+        {{ form.customer_name }}
+
+        <br><br>
+
+        {{ form.amount.label_tag }}
+        {{ form.amount }}
+
+        <br><br>
+
+        {{ form.payment_method.label_tag }}
+        {{ form.payment_method }}
+
+        <br><br>
+
+        <button type="submit">Submit Payment</button>
+    </form>
+
+</body>
+</html>
