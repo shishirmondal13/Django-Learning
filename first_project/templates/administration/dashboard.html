@@ -1,0 +1,48 @@
+
+{% extends 'base.html' %}
+
+{% block title %}Administration Dashboard{% endblock %}
+
+{% block content %}
+
+<div class="container mt-4">
+
+    <h2>Administration Dashboard</h2>
+    <p>Welcome, {{ username }}</p>
+
+    <hr>
+
+    <h4>Accessible Districts</h4>
+
+    <div class="row">
+        {% for district in districts %}
+        <div class="col-md-4 mb-3">
+            <div class="card p-3">
+                <h5>{{ district.name }}</h5>
+            </div>
+        </div>
+        {% empty %}
+        <p>No district available.</p>
+        {% endfor %}
+    </div>
+
+    <hr>
+
+    <h4>Accessible Upazilas</h4>
+
+    <div class="row">
+        {% for upazila in upazilas %}
+        <div class="col-md-4 mb-3">
+            <div class="card p-3">
+                <h5>{{ upazila.name }}</h5>
+                <small>District: {{ upazila.district.name }}</small>
+            </div>
+        </div>
+        {% empty %}
+        <p>No upazila available.</p>
+        {% endfor %}
+    </div>
+
+</div>
+
+{% endblock %}

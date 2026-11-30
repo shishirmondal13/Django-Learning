@@ -42,6 +42,7 @@ INSTALLED_APPS = [
     'user_authentication',
     'products',
     'top_slide',
+    'administration',
 ]
 
 MIDDLEWARE = [
